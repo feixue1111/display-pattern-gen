@@ -1,0 +1,73 @@
+{
+  "name": "菱形（Diamond）",
+  "description": "3×2 cell，红蓝上下错位、绿色居中，菱形子像素轮廓",
+  "cell_width_px": 3,
+  "cell_height_px": 2,
+  "subpixels": [
+    {
+      "id": "b",
+      "color": "B",
+      "shape": "poly",
+      "x": 0,
+      "y": 0,
+      "w": 2,
+      "h": 2,
+      "points": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "g",
+      "color": "G",
+      "shape": "rect",
+      "x": 1,
+      "y": 0,
+      "w": 1,
+      "h": 2
+    },
+    {
+      "id": "r",
+      "color": "R",
+      "shape": "poly",
+      "x": 1,
+      "y": 0,
+      "w": 2,
+      "h": 2,
+      "points": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "row_offset_px": 1,
+  "offset_pattern": "row_parity"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "checker_8px",
+  "type": "checkerboard",
+  "params": {
+    "cell_w": 8,
+    "cell_h": 8,
+    "value_a": 0,
+    "value_b": 255
+  }
+}

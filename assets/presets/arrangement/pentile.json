@@ -1,0 +1,44 @@
+{
+  "name": "PenTile（菱形近似）",
+  "description": "2×2 cell，绿色对角双点、红蓝各一，模拟 PenTile 子像素稀疏",
+  "cell_width_px": 2,
+  "cell_height_px": 2,
+  "subpixels": [
+    {
+      "id": "g1",
+      "color": "G",
+      "shape": "circle",
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "id": "r",
+      "color": "R",
+      "shape": "circle",
+      "x": 1,
+      "y": 0,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "id": "b",
+      "color": "B",
+      "shape": "circle",
+      "x": 0,
+      "y": 1,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "id": "g2",
+      "color": "G",
+      "shape": "circle",
+      "x": 1,
+      "y": 1,
+      "w": 1,
+      "h": 1
+    }
+  ]
+}

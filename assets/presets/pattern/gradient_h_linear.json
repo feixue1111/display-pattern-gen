@@ -1,0 +1,10 @@
+{
+  "name": "gradient_h_linear",
+  "type": "gradient",
+  "params": {
+    "direction": "horizontal",
+    "start": 0,
+    "stop": 255,
+    "gamma": 1.0
+  }
+}

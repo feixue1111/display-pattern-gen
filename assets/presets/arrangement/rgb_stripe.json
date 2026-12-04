@@ -1,0 +1,35 @@
+{
+  "name": "RGB 条状",
+  "description": "标准条状排布，R/G/B 水平三次像素",
+  "cell_width_px": 3,
+  "cell_height_px": 1,
+  "subpixels": [
+    {
+      "id": "r",
+      "color": "R",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "id": "g",
+      "color": "G",
+      "shape": "rect",
+      "x": 1,
+      "y": 0,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "id": "b",
+      "color": "B",
+      "shape": "rect",
+      "x": 2,
+      "y": 0,
+      "w": 1,
+      "h": 1
+    }
+  ]
+}

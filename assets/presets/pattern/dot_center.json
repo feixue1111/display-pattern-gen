@@ -1,0 +1,10 @@
+{
+  "name": "dot_center",
+  "type": "dot",
+  "params": {
+    "x": 959,
+    "y": 539,
+    "size": 1,
+    "value": 255
+  }
+}

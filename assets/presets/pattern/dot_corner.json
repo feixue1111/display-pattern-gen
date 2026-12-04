@@ -1,0 +1,10 @@
+{
+  "name": "dot_corner",
+  "type": "dot",
+  "params": {
+    "x": 0,
+    "y": 0,
+    "size": 1,
+    "value": 255
+  }
+}

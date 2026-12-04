@@ -1,0 +1,12 @@
+{
+  "name": "gray_gamma22",
+  "type": "gray_steps",
+  "params": {
+    "start": 0,
+    "stop": 255,
+    "steps": 11,
+    "distribution": "gamma",
+    "gamma": 2.2,
+    "layout": "horizontal"
+  }
+}

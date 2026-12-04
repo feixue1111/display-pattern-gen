@@ -1,0 +1,10 @@
+{
+  "name": "gradient_v_linear",
+  "type": "gradient",
+  "params": {
+    "direction": "vertical",
+    "start": 0,
+    "stop": 255,
+    "gamma": 1.0
+  }
+}

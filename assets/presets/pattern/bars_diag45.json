@@ -1,0 +1,10 @@
+{
+  "name": "bars_diag45",
+  "type": "bars",
+  "params": {
+    "orientation": "diag45",
+    "period": 8,
+    "duty": 0.5,
+    "phase": 0
+  }
+}

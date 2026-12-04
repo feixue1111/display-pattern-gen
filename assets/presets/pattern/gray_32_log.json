@@ -1,0 +1,11 @@
+{
+  "name": "gray_32_log",
+  "type": "gray_steps",
+  "params": {
+    "start": 1,
+    "stop": 255,
+    "steps": 32,
+    "distribution": "log",
+    "layout": "horizontal"
+  }
+}

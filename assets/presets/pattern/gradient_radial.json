@@ -1,0 +1,10 @@
+{
+  "name": "gradient_radial",
+  "type": "gradient",
+  "params": {
+    "direction": "radial",
+    "start": 0,
+    "stop": 255,
+    "gamma": 1.0
+  }
+}

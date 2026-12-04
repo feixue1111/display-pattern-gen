@@ -1,0 +1,7 @@
+{
+  "name": "solid_white",
+  "type": "solid",
+  "params": {
+    "value": 255
+  }
+}

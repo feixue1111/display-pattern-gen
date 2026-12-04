@@ -1,0 +1,44 @@
+{
+  "name": "RGBW 条状",
+  "description": "四色条状排布，含白色子像素",
+  "cell_width_px": 4,
+  "cell_height_px": 1,
+  "subpixels": [
+    {
+      "id": "r",
+      "color": "R",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "id": "g",
+      "color": "G",
+      "shape": "rect",
+      "x": 1,
+      "y": 0,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "id": "b",
+      "color": "B",
+      "shape": "rect",
+      "x": 2,
+      "y": 0,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "id": "w",
+      "color": "W",
+      "shape": "rect",
+      "x": 3,
+      "y": 0,
+      "w": 1,
+      "h": 1
+    }
+  ]
+}

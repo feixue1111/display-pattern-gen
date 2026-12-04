@@ -1,0 +1,83 @@
+[project]
+name = "display-pattern-gen"
+version = "0.1.0"
+description = "Deterministic test-pattern generator for display panel R&D and production debugging"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 96
+target-version = "py310"
+src = ["app", "tests"]
+
+[tool.ruff.lint]
+select = [
+    "E",    # pycodestyle errors
+    "W",    # pycodestyle warnings
+    "F",    # pyflakes
+    "I",    # isort
+    "B",    # bugbear
+    "UP",   # pyupgrade
+    "C4",   # comprehensions
+    "SIM",  # simplify
+    "RUF",  # ruff-specific
+]
+ignore = [
+    "E501",    # line length is enforced by the formatter
+    "RUF001",  # ambiguous unicode (Chinese punctuation in strings is intended)
+    "RUF002",
+    "RUF003",
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["B011"]
+# The performance and GUI scripts must configure logging and sys.argv *before*
+# importing Qt, which forces imports below module-level statements.
+"tests/perf_preview.py" = ["E402"]
+"tests/stress_test.py" = ["E402"]
+"tests/gui_rule_check.py" = ["E402"]
+"tests/gui_arrangement_check.py" = ["E402"]
+"tests/gui_m4_check.py" = ["E402"]
+"tests/gui_m5_m6_check.py" = ["E402"]
+"tests/gui_v12_check.py" = ["E402"]
+"tests/gui_rule_rgb_check.py" = ["E402"]
+"tests/gui_v14_check.py" = ["E402"]
+"tests/gui_v15_check.py" = ["E402"]
+"tests/gui_v16_check.py" = ["E402"]
+"tests/ui_probe.py" = ["E402"]
+"tests/ui_evidence.py" = ["E402"]
+"tests/ui_editor_e2e.py" = ["E402"]
+"tests/ui_edit_size.py" = ["E402"]
+"tests/ui_edit_size_shot.py" = ["E402"]
+"tests/ui_tone_check.py" = ["E402"]
+"tests/ui_tone_shot.py" = ["E402"]
+
+[tool.mypy]
+python_version = "3.10"
+warn_unused_configs = true
+warn_redundant_casts = true
+warn_unused_ignores = false
+no_implicit_optional = true
+check_untyped_defs = true
+
+# The core, io and utils layers are held to strict typing; the Qt layer is
+# relaxed because PySide6 stubs are incomplete for signal/slot plumbing.
+[[tool.mypy.overrides]]
+module = ["app.core.*", "app.io.*", "app.utils.*", "app.cli"]
+disallow_untyped_defs = true
+disallow_incomplete_defs = true
+strict_equality = true
+
+[[tool.mypy.overrides]]
+module = ["app.ui.*"]
+disallow_untyped_defs = false
+
+[[tool.mypy.overrides]]
+module = ["PIL.*", "numpy.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = [
+    "slow: long-running stress tests (deselect with -m 'not slow')",
+]

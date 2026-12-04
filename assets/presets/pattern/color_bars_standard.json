@@ -1,0 +1,9 @@
+{
+  "name": "color_bars_standard",
+  "type": "color_bars",
+  "params": {
+    "mode": "standard",
+    "count": 8,
+    "vertical": true
+  }
+}

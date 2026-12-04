@@ -1,0 +1,10 @@
+{
+  "name": "bars_horizontal_1px",
+  "type": "bars",
+  "params": {
+    "orientation": "horizontal",
+    "period": 2,
+    "duty": 0.5,
+    "phase": 0
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "方形单色像素",
+  "description": "无子像素拆分，一个逻辑像素对应一个物理像素",
+  "cell_width_px": 1,
+  "cell_height_px": 1,
+  "subpixels": [
+    {
+      "id": "w",
+      "color": "W",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 1
+    }
+  ]
+}

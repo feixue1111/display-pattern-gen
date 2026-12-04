@@ -1,0 +1,10 @@
+{
+  "name": "checker_32px",
+  "type": "checkerboard",
+  "params": {
+    "cell_w": 32,
+    "cell_h": 32,
+    "value_a": 0,
+    "value_b": 255
+  }
+}

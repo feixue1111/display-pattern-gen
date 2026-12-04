@@ -1,0 +1,11 @@
+{
+  "name": "gray_8_steps",
+  "type": "gray_steps",
+  "params": {
+    "start": 0,
+    "stop": 255,
+    "steps": 8,
+    "distribution": "linear",
+    "layout": "horizontal"
+  }
+}

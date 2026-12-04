@@ -1,0 +1,37 @@
+{
+  "name": "Delta / Triad（三角形）",
+  "description": "3×2 cell，R/G/B 呈三角排列，奇数行偏移半个 cell",
+  "cell_width_px": 3,
+  "cell_height_px": 2,
+  "subpixels": [
+    {
+      "id": "r",
+      "color": "R",
+      "shape": "circle",
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "id": "g",
+      "color": "G",
+      "shape": "circle",
+      "x": 2,
+      "y": 0,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "id": "b",
+      "color": "B",
+      "shape": "circle",
+      "x": 1,
+      "y": 1,
+      "w": 1,
+      "h": 1
+    }
+  ],
+  "col_offset_px": 1,
+  "offset_pattern": "row_parity"
+}

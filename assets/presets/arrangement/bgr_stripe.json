@@ -1,0 +1,35 @@
+{
+  "name": "BGR 条状（反序）",
+  "description": "R/G/B 顺序反转的条状排布",
+  "cell_width_px": 3,
+  "cell_height_px": 1,
+  "subpixels": [
+    {
+      "id": "b",
+      "color": "B",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "id": "g",
+      "color": "G",
+      "shape": "rect",
+      "x": 1,
+      "y": 0,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "id": "r",
+      "color": "R",
+      "shape": "rect",
+      "x": 2,
+      "y": 0,
+      "w": 1,
+      "h": 1
+    }
+  ]
+}

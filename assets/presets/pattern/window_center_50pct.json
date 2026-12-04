@@ -1,0 +1,11 @@
+{
+  "name": "window_center_50pct",
+  "type": "window",
+  "params": {
+    "x": 480,
+    "y": 270,
+    "w": 960,
+    "h": 540,
+    "value": 255
+  }
+}
